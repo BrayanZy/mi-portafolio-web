@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jesus Zambrano - Personal Portfolio</title>
+
+    <link rel="shortcut icon" href="images/LogoJ.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="estilo.css">
+
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+    <main>
+
+        <aside class="sidebar" data-sidebar>
+
+            <div class="sidebar-info">
+                <figure class="avatar-box">
+                    <img src="images/Myimage.jpg" alt="Jesus Zambrano" width="80" class="avatar-static">
+                    <img src="images/LogoJ.png" alt="Tu GIF" width="100" class="avatar-gif">
+                </figure>
+
+
+                <div class="info-content">
+                    <h1 class="name" title="jesus Z.">Jesus Zambrano</h1>
+
+                    <p class="title">Student of Information Systems Development</p>
+                </div>
+
+                <button class="info_more-btn" id="contact-toggle" data-sidebar-btn
+                    aria-label="Toggle contact information">
+                    <span>Show Contacts ☎️</span>
+                    <ion-icon name="chevron-down"></i on-icon>
+                </button>x
+
+                <button class="info_more-btn" id="theme-toggle" aria-label="Toggle dark/light mode" data-sidebar-btn>
+                    <span id="theme-toggle-icon">Visibility mode 🌙</span>
+                </button>
+
+            </div>
+
+            <div class="sidebar-info_more">
+
+                <div class="separator"></div>
+
+                <ul class="contacts-list">
+
+                    <li class="contact-item">
+
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+
+                            <a href="zambranobrayan764@gmail.com" class="contact-link">zambranobrayan764@gmail.com</a>
+                        </div>
+
+                    </li>
+
+                    <li class="contact-item">
+
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Phone</p>
+
+                            <a href="tel:+51 967 402 026" class="contact-link">+51 967 402 026</a>
+                        </div>
+
+                    </li>
+
+                    <li class="contact-item">
+
+                        <div class="icon-box">
+                            <ion-icon name="calendar-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Birthday</p>
+
+                            <time datetime="2005-07-08">February 16, 2004</time>
+                        </div>
+
+                    </li>
+
+                    <li class="contact-item">
+
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+
+                            <address>Lima , Peru</address>
+                        </div>
+
+                    </li>
+
+                </ul>
+
+                <div class="separator"></div>
+
+                <ul class="social-list">
+
+                    <li class="social-item">
+                        <a href="https://github.com/BrayanZy" class="social-link" aria-label="Github Profile">
+                            <ion-icon name="logo-github"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a href="https://www.figma.com" class="social-link" aria-label="Figma Profile">
+                            <ion-icon name="logo-figma"></ion-icon>
+                        </a>
+                    </li>
+
+                    <li class="social-item">
+                        <a href="https://www.linkedin.com/in/brayan-zambrano-8744482b8/" class="social-link"
+                            aria-label="LinkedIn Profile">
+                            <ion-icon name="logo-linkedin"></ion-icon>
+                        </a>
+                    </li>
+
+                </ul>
+
+
+            </div>
+
+        </aside>
+
+
+
+
+
+        <div class="main-content">
+
+            <nav class="navbar">
+
+                <ul class="navbar-list">
+
+
+                    <li class="navbar-item">
+                        <button class="navbar-link active" data-nav-link data-page-target="about">About</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link data-page-target="resume">Resume</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link data-page-target="certifications">
+                            Certifications
+                        </button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <button class="navbar-link" data-nav-link data-page-target="projects">Projects</button>
+                    </li>
+
+                    <li class="navbar-item">
+                        <a href="contact.html" class="navbar-link" data-nav-link data-page-target="contact">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+
+
+
+            <article class="about active" data-page="about">
+
+                <header>
+                    <h2 class="h2 article-title">About me</h2>
+                </header>
+
+                <section class="about-text">
+                    <span class="typing-text" aria-live="polite"></span>
+                    <p>
+                        I love building tech that actually makes life easier — a mix of design, data, and just a pinch
+                        of curiosity.
+                        Curiosity drives me, code excites me, and coffee… well, coffee fuels me. I turn wild ideas into
+                        solutions that (hopefully) make people go “wow!”
+                        Always learning, always experimenting, and always slightly obsessed with new tech and skills.
+                        I’ve got a solid base in theory, a bunch of hands-on from projects, and an endless
+                        appetite for more.
+                    </p>
+                </section>
+
+
+                <section class="service">
+
+                    <h3 class="h3 service-title">My work blends...</h3>
+
+                    <ul class="service-list">
+
+                        <li class="service-item hover">
+
+                            <div class="service-icon-box">
+                                <img src="images/frontend.png" alt="web dev icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Web development</h4>
+
+                                <p class="service-item-text">
+                                    Turning ideas into responsive reality : buildWebsite(userVision);
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="service-item hover">
+
+                            <div class="service-icon-box">
+                                <img src="images/ui2-design.png" alt="ui-ux icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">UI-UX Designing</h4>
+
+                                <p class="service-item-text">
+                                    Designing user journeys, not just screens : designFlow(userFirst);
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="service-item hover">
+
+                            <div class="service-icon-box">
+                                <img src="images/data_science.png" alt="data science icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Data Science</h4>
+
+                                <p class="service-item-text">
+                                    From data to decisions : data.clean().analyze().visualize()
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="service-item hover">
+
+                            <div class="service-icon-box">
+                                <img src="images/database.png" alt="database management icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Database Management</h4>
+
+                                <p class="service-item-text">
+                                    Keeping data in check using SQL :
+                                    SELECT * FROM creativity ORDER BY impact ;
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="service-item hover">
+
+                            <div class="service-icon-box">
+                                <img src="images/cloud.png" alt="Cloud computing icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Cloud Computing</h4>
+
+                                <p class="service-item-text">
+                                    Leveraging Cloud platforms to deliver scalable solutions :
+                                    cloud.deploy(projects.seamlessly);
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="service-item hover">
+
+                            <div class="service-icon-box">
+                                <img src="images/iot.png" alt="iot icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Internet of Things</h4>
+
+                                <p class="service-item-text">
+                                    Giving life to machines : connect(sensor).to(reality);
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="service-item hover">
+
+                            <div class="service-icon-box">
+                                <img src="images/blockchain.png" alt="blockchain icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Blockchain</h4>
+
+                                <p class="service-item-text">
+                                    Implementing decentralized applications keeping things transparent and secure :
+                                    deploy(smartContract);
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <li class="service-item hover">
+
+                            <div class="service-icon-box">
+                                <img src="images/project-management.png" alt="Project Management" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Project Management</h4>
+
+                                <p class="service-item-text">
+                                    Combining technical knowledge with project management skills :
+                                    organize(tasks).execute().deliver();
+                                </p>
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                </section>
+
+                <div class="separator"></div>
+
+                <section class="code-snippets">
+                    <h2 class="h2 article-title">Know me more</h2>
+                    <h3 class="h4">Through few Snippets from My Stack</h3>
+                    <br>
+
+                    <div class="code-notes">
+
+                        <div class="code-card flip-container">
+                            <div class="flipper">
+                                <div class="front">
+                                    <h4 class="card-heading">My Productivity hack..?</h4>
+                                    <button class="reveal-btn">Click to Reveal</button>
+                                </div>
+
+                                <div class="back">
+                                    <div class="code-lang">Python</div>
+                                    <button class="copy-btn" aria-label="Copy Python code snippet">📋 Copy</button>
+                                    <pre><code>
+if task in priority_queue:
+    print("🗣️ ¡ESO SE HACE AHORITA MISMO, CARAJO!")
+    deep_focus(task)
+else:
+    print("😒 Esa vaina déjala para después...")
+    archive(task)
+
+                                    </code></pre>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="code-card flip-container">
+                            <div class="flipper">
+                                <div class="front">
+                                    <h4 class="card-heading">How I achieve Perfectionism?</h4>
+                                    <button class="reveal-btn">Click to Reveal</button>
+                                </div>
+
+                                <div class="back">
+                                    <div class="code-lang">php</div>
+                                    <button class="copy-btn" aria-label="Copy PHP code snippet">📋 Copy</button>
+                                    <pre><code>
+    &lt;?php
+    // Perfección es para los pobres. Lánzalo y vemos si explota.
+    while (!$perfect) {
+      ship_it();
+    }
+    ?>
+                                    </code></pre>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="code-card flip-container">
+                            <div class="flipper">
+                                <div class="front">
+                                    <h4 class="card-heading">My tool Kit a.k.a. Developer Essentials?</h4>
+                                    <button class="reveal-btn">Click to Reveal</button>
+                                </div>
+
+                                <div class="back">
+                                    <div class="code-lang">c++</div>
+                                    <button class="copy-btn" aria-label="Copy C++ code snippet">📋 Copy</button>
+                                    <pre><code>
+    class Toolbox {
+public:
+    std::vector<std::string> essentials = {
+        "ChatGPT", "StackOverflow", "Rezar"
+    };
+};
+
+                                    </code></pre>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="code-card flip-container">
+                            <div class="flipper">
+                                <div class="front">
+                                    <h4 class="card-heading">When I get caught in Workaholic Mode?</h4>
+                                    <button class="reveal-btn">Click to Reveal</button>
+                                </div>
+
+                                <div class="back">
+                                    <div class="code-lang">js</div>
+                                    <button class="copy-btn" aria-label="Copy JavaScript code snippet">📋 Copy</button>
+                                    <pre><code>
+try {
+  takeBreak();
+  hydrate();
+} catch (workaholicMode) {
+  setTimeout(() => {
+    console.log("Demasiado tarde, ya renunció tu salud mental 💀");
+    resetMindset();
+  }, 5000);
+}
+
+                                    </code></pre>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="code-card flip-container">
+                            <div class="flipper">
+                                <div class="front">
+                                    <h4 class="card-heading">Work-Life Balance for me?</h4>
+                                    <button class="reveal-btn">Click to Reveal</button>
+                                </div>
+
+                                <div class="back">
+                                    <div class="code-lang">css</div>
+                                    <button class="copy-btn" aria-label="Copy CSS code snippet">📋 Copy</button>
+                                    <pre><code>
+.dev-life {
+  work: 120%;
+  break: -20%;
+  overflow: hidden; /* jajaja exacto, la vida también */
+}
+
+                                    </code></pre>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="code-card flip-container">
+                            <div class="flipper">
+                                <div class="front">
+                                    <h4 class="card-heading">Be on a Loop, Until a Pro!</h4>
+                                    <button class="reveal-btn">Click to Reveal</button>
+                                </div>
+
+                                <div class="back">
+                                    <div class="code-lang">java</div>
+                                    <button class="copy-btn" aria-label="Copy Java code snippet">📋 Copy</button>
+                                    <pre><code>
+while (!pro) {
+    keepLearning();
+    System.out.println("Sigo aprendiendo porque aún no soy pro 😭");
+}
+
+                                    </code></pre>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+
+            </article>
+
+
+
+
+            <article class="resume" data-page="resume">
+
+                <header>
+                    <h2 class="h2 article-title">Resume</h2>
+                </header>
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="code-slash-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Experience</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+
+                            <h4 class="h4 timeline-item-title">Continuing Education</h4>
+
+                            <span>Instituto Superior Idat</span>
+
+                            <time datetime="2025-05">May 2025 — Present</time>
+
+                            <p class="timeline-text">
+                                Continuing studies in Information Systems and related technologies.
+                            </p>
+
+                        </li>
+
+                        <li class="timeline-item">
+
+                            <h4 class="h4 timeline-item-title">Tech Trainee</h4>
+
+                            <span>International Training Hub</span>
+
+                            <time datetime="2025-06">June — August 2025</time>
+
+                            <p class="timeline-text">
+                                Explored JavaScript frameworks and blockchain fundamentals. Designed and tested smart
+                                contracts using Solidity in real-world scenarios.
+                            </p>
+
+                        </li>
+
+
+                    </ol>
+
+                </section>
+
+
+                <div class="separator"> </div>
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="school-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Education</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+
+                            <h4 class="h4 timeline-item-title">Técnico en Desarrollo de Sistemas de Información </h4>
+
+                            <span>Instituto Superior IDAT</span>
+
+
+                            <p class="timeline-text">
+                                Session : 2023-2025 <br>
+                                CGPA : 17.00
+                            </p>
+
+                        </li>
+
+                        <li class="timeline-item">
+
+                            <h4 class="h4 timeline-item-title">Cisco Certification</h4>
+
+                            <span>Instituto Superior IDAT</span>
+
+                            <p class="timeline-text">
+                                Session: 2023-2024 <br> Score: 95%
+                            </p>
+
+                        </li>
+
+                        <li class="timeline-item">
+
+                            <h4 class="h4 timeline-item-title">Chamber of Commerce & International Training</h4>
+
+                            <span>Instituto Superior IDAT</span>
+
+                            <p class="timeline-text">
+                                Session: 2019-2020 <br> Certification Completed
+                            </p>
+
+                        </li>
+
+
+                    </ol>
+
+                </section>
+
+
+                <div class="separator"> </div>
+                <section class="skills">
+
+                    <h3 class="h3 skills-title">My Tech Stack</h3>
+                    <br>
+
+                    <h3 class="skills-subtitle" style="color: var(--vegas-gold);">Programming Languages</h3>
+                    <ul class="skills-list has-scrollbar">
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="JavaScript skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                                    alt="JavaScript Icon" />
+                            </a>
+                            <p>JavaScript</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="SQL skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
+                                    alt="SQL Icon" />
+                            </a>
+                            <p>SQL</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="HTML skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                                    alt="HTML Icon" />
+                            </a>
+                            <p>HTML</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="CSS skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                                    alt="CSS Icon" />
+                            </a>
+                            <p>CSS</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Java skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+                                    alt="Java Icon" />
+                            </a>
+                            <p>Java</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Solidity skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/solidity/solidity-original.svg"
+                                    class="dark-svg" alt="Solidity Icon" />
+                            </a>
+                            <p>Solidity</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Python skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                                    alt="Python Icon" />
+                            </a>
+                            <p>Python</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="C skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+                                    alt="C Icon" />
+                            </a>
+                            <p>C</p>
+                        </li>
+                        <li class="skills-item">
+                            <a href="#" aria-label="C# skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+                                    alt="C# Icon" />
+                            </a>
+                            <p>C#</p>
+                        </li>
+
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="PHP skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+                                    alt="PHP Icon" />
+                            </a>
+                            <p>PHP</p>
+                        </li>
+                    </ul>
+
+                    <br> <br>
+
+                    <h3 class="skills-subtitle" style="color: var(--vegas-gold);">Libraries & Frameworks</h3>
+
+                    <ul class="skills-list has-scrollbar">
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Pandas skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"
+                                    class="dark-svg" alt="Pandas Icon" />
+                            </a>
+                            <p>Pandas</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="OpenCV skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg"
+                                    alt="OpenCV Icon" />
+                            </a>
+                            <p>Opencv</p>
+                        </li>
+                        <li class="skills-item">
+                            <a href="#" aria-label="Spring Tools skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
+                                    alt="Spring Tools Icon" />
+                            </a>
+                            <p>Spring Tools</p>
+                        </li>
+
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Tailwind skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+                                    alt="Tailwind Icon" />
+                            </a>
+                            <p>Tailwind</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Bootstrap skill icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-plain.svg"
+                                    alt="Bootstrap Icon" />
+                            </a>
+                            <p>Bootstrap</p>
+                        </li>
+
+                    </ul>
+                    <br> <br>
+
+                    <h3 class="skills-subtitle" style="color: var(--vegas-gold);">Tools & Platforms</h3>
+                    <ul class="skills-list has-scrollbar">
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Git tool icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain.svg"
+                                    alt="Git Icon" />
+                            </a>
+                            <p>Git</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Figma tool icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
+                                    alt="Figma Icon" />
+                            </a>
+                            <p>Figma</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Oracle tool icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg"
+                                    alt="Oracle Icon" />
+                            </a>
+                            <p>Oracle</p>
+                        </li>
+
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Canva tool icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg"
+                                    alt="Canva Icon" />
+                            </a>
+                            <p>Canva</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="VSCode tool icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                                    alt="VSCode Icon" />
+                            </a>
+                            <p>VSCode</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Eclipse tool icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg"
+                                    alt="Eclipse Icon" />
+                            </a>
+                            <p>Eclipse</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="IntelliJ tool icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg"
+                                    alt="Intellij Icon" />
+                            </a>
+                            <p>Intellij</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Jupyter tool icon">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg"
+                                    alt="Jupyter Icon" />
+                            </a>
+                            <p>jupyter</p>
+                        </li>
+
+                    </ul>
+
+                </section>
+                <br>
+
+                <div class="separator"> </div>
+                <h3 class="h3">Growth doesn't stop at the compiler...</h3>
+                <br>
+                <section class="skills">
+
+                    <h3 class="skills-subtitle" style="color: var(--vegas-gold);">Interests and Hobbies</h3>
+                    <ul class="skills-list has-scrollbar">
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Pokémon GO hobby icon">
+                                <img src="images/pokemon-go.png" alt="Pokémon GO Icon" />
+                            </a>
+                            <p>Catching 'em all in Pokémon GO</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Left 4 Dead hobby icon">
+                                <img src="images/left4_dead.png" alt="Left 4 Dead Icon" />
+                            </a>
+                            <p>Zombie slayer in Left 4 Dead</p>
+                        </li>
+
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="TikTok Streaks hobby icon">
+                                <img src="images/tiktok.png" alt="TikTok Icon" />
+                            </a>
+                            <p>Keeping TikTok streaks alive 🔥</p>
+                        </li>
+
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Streaming Anime hobby icon">
+                                <img src="images/anime.png" alt="Anime Icon" />
+                            </a>
+                            <p>Binge-watching Anime 🍿</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Travelling hobby icon">
+                                <img src="images/Travelling.png" alt="Passport Icon" />
+                            </a>
+                            <p>Travelling </p>
+                        </li>
+
+                        <li class="skills-item">
+                            <a href="#" aria-label="Exploring cultures hobby icon">
+                                <img src="images/cultures.png" alt="Ethnic Icon" />
+                            </a>
+                            <p>Exploring cultures</p>
+                        </li>
+
+                    </ul>
+
+                </section>
+
+                <br>
+
+                <section class="timeline">
+
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="ribbon-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Co-curricular Activities</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+
+                        <li class="timeline-item">
+
+                            <h4 class="h4 timeline-item-title">🏆 Campeonato Escolar</h4>
+
+                            <span>Ganando la Copa con Estilo</span>
+
+                            <p class="timeline-text">
+                                Participamos en un emocionante partido en el colegio y ¡ganamos la copa! ⚽🏀🏅
+                                Fue una experiencia increíble de trabajo en equipo, emoción y celebración con todos los
+                                compañeros.
+                            </p>
+
+                        </li>
+
+                    </ol>
+                </section>
+
+            </article>
+
+            <article class="certifications" data-page="certifications">
+                <header>
+                    <h2 class="h2 article-title">Certifications</h2>
+                </header>
+
+                <section class="certifications-content">
+                    <p>This is where the certification content will go.</p>
+                </section>
+            </article>
+
+
+            <article class="projects" data-page="projects">
+
+                <header>
+                    <h2 class="h2 article-title">Projects</h2>
+                </header>
+
+                <section class="projects-content">
+                    <p>This is where the project content will go. Coming Soon........</p>
+                </section>
+            </article>
+
+
+            <article class="blogs" data-page="blogs">
+
+                <header>
+                    <h2 class="h2 article-title">Blogs</h2>
+                </header>
+
+                <section class="blogs-content">
+                    <p>This is where the blog content will go.</p>
+                </section>
+            </article>
+
+
+            <article class="contact" data-page="contact">
+
+                <header>
+                    <h2 class="h2 article-title">Contact</h2>
+                </header>
+
+                <section class="contact-content">
+                    <p>This is where the contact form and map will go.</p>
+                </section>
+
+            </article>
+
+        </div>
+
+    </main>
+
+
+    <script src="scrip.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
